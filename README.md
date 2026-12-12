@@ -1,4 +1,4 @@
-# Hi there, I'm Nicolas! 👋
+# Hi there, I'm Gabriel Nicolas! 👋
 
 🎓 **Computer Science student** based in Brazil <img src="https://flagcdn.com/w20/br.png" width="20" alt="Brazil" />  
 💻 Interested in **[Backend Development]**  
